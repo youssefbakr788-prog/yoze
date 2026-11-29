@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100" role="img" aria-label="Original digital illustration of female fashion in coat style">
+    <defs>
+      <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#142234"/><stop offset=".6" stop-color="#111d31"/><stop offset="1" stop-color="#050a13"/></linearGradient>
+      <radialGradient id="lit" cx=".46" cy=".33" r=".72"><stop stop-color="#7592b5" stop-opacity=".49"/><stop offset=".72" stop-color="#7592b5" stop-opacity="0"/></radialGradient>
+      <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0d1c30" stop-opacity=".08"/><stop offset="1" stop-color="#09101c"/></linearGradient>
+      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".32" numOctaves="3" seed="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".055"/></feComponentTransfer></filter>
+      <filter id="blur"><feGaussianBlur stdDeviation="35"/></filter>
+    </defs>
+    <rect width="900" height="1100" fill="url(#bg)"/>
+    <circle cx="532" cy="360" r="488" fill="url(#lit)"/>
+    <path d="M0 480 L140 465 L210 150 L295 150 L350 518 L448 394 L523 460 L601 113 L653 113 L730 473 L900 423 V1100 H0Z" fill="#172b45" opacity=".33"/>
+    <path d="M0 700 L900 700 V1100 H0Z" fill="url(#ground)"/>
+    <path d="M92 128 V850 M793 128 V850" stroke="#b9cdec" stroke-opacity=".13" stroke-width="2"/>
+    <path d="M38 200 H855 M38 852 H855" stroke="#d6e4fb" stroke-opacity=".11"/>
+    <ellipse cx="447" cy="1020" rx="283" ry="52" fill="#010409" opacity=".55" filter="url(#blur)"/>
+    <!-- figure back legs -->
+    <path d="M325 909 Q321 1024 310 1100 L428 1100 L447 928 L466 1100 L583 1100 Q574 1030 567 909Z" fill="#0f1826"/>
+    <path d="M340 942 Q397 974 450 942 Q510 973 567 941" fill="none" stroke="#6588ad" stroke-opacity=".35" stroke-width="5"/>
+    <!-- neckline back --> <path d="M402 380 L405 449 Q452 475 497 442 L492 375Z" fill="#cd9a7b"/>
+    <!-- arms and outfit --> <path d="M338 432 Q384 417 407 426 Q451 455 490 418 Q531 425 566 446 L661 504 L711 746 L611 774 L592 656 L605 994 L448 1042 L278 998 L299 654 L277 777 L182 754 L218 506Z" fill="#d6d7df"/>
+        <path d="M392 430 L456 889 L518 430 L477 520 L448 900 L430 519Z" fill="#142238" opacity=".73"/>
+        <path d="M353 488 Q437 528 545 484" stroke="#dae7f1" stroke-width="4" opacity=".13" fill="none"/>
+        <circle cx="487" cy="617" r="7" fill="#d1d8df"/><circle cx="482" cy="709" r="7" fill="#d1d8df"/><circle cx="476" cy="810" r="7" fill="#d1d8df"/>
+        
+    <!-- face, head and head covering --><path d="M360 335 C330 265 360 185 444 181 C550 165 577 236 562 339 L528 432 L360 429 Z" fill="#10141b"/>
+        <path d="M345 314 Q333 251 385 197 Q446 148 505 194 Q548 226 560 306 L543 413 Q519 376 504 329 Q487 371 446 379 Q400 367 380 324 Q371 372 345 411Z" fill="#7592b5" opacity=".87"/>
+        <ellipse cx="447" cy="295" rx="70" ry="86" fill="#cd9a7b"/>
+        <path d="M379 284 Q385 194 458 194 Q514 201 522 280 Q505 254 486 236 Q442 269 388 260Z" fill="#7592b5"/>
+        <path d="M376 342 Q408 399 445 405 Q489 398 520 348 L567 485 Q464 537 326 468 Z" fill="#7592b5"/>
+        <path d="M393 352 Q449 412 511 353" fill="none" stroke="#d7e8ff" opacity=".27" stroke-width="13"/>
+        
+    <path d="M404 301 Q420 295 432 302 M467 302 Q482 295 495 302" stroke="#342c29" fill="none" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="419" cy="303" r="3.4" fill="#18191d"/><circle cx="482" cy="303" r="3.4" fill="#18191d"/>
+    <path d="M450 307 L444 337 Q454 342 464 337" stroke="#855c51" fill="none" stroke-width="3.3" opacity=".7"/>
+    <path d="M428 357 Q451 366 475 354" stroke="#855450" fill="none" stroke-width="4" stroke-linecap="round"/>
+    <path d="M398 475 Q458 522 511 471" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3"/>
+    <!-- brand capsule -->
+    <rect x="387" y="602" width="120" height="34" rx="4" fill="#060c15" opacity=".7"/>
+    <text x="447" y="626" font-family="Arial Black,Arial" text-anchor="middle" font-size="24" fill="white" letter-spacing="3" font-weight="900">YOZE</text>
+    <rect width="900" height="1100" filter="url(#grain)" opacity=".27"/>
+    <text x="57" y="104" font-size="20" font-family="Arial,sans-serif" fill="#edf5ff" opacity=".70" letter-spacing="7">YOZE / YOUR ZONE</text>
+        <text x="52" y="1003" font-size="145" font-family="Arial Black,Arial,sans-serif" fill="#f4f7ff" opacity=".075" font-weight="900" letter-spacing="-11">003</text>
+        <path d="M47 1063 H850" stroke="#c8daff" opacity=".3" />
+        <text x="51" y="1083" font-size="14" font-family="Arial" letter-spacing="3" fill="#d7e5fc" opacity=".8">MODEST / BEYOND THE ORDINARY</text><text x="836" y="1083" text-anchor="end" font-size="13" font-family="Arial" letter-spacing="3" fill="#d7e5fc" opacity=".8">EST. 2026 / EGYPT</text>
+    </svg>
