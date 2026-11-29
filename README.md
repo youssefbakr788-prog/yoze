@@ -1,18 +1,27 @@
-# YOZE — YOUR ZONE (Concept Website v3)
+# YOZE — YOUR ZONE
 
-A standalone, offline-previewable branded landing page for the Egyptian YOZE clothing label.
+Production-style **static pre-launch storefront** for a fictional/coming-soon Egyptian streetwear & modest fashion line.
 
-## Features
-- Original black / royal blue / silver visual identity
-- 11 locally bundled SVG fashion **illustrations** — no broken third-party image URLs
-- Men's and Modest collections, concept catalogue, filters, wishlist, search, local preview bag, responsive navigation
-- No framework/build required: open `index.html` or upload the entire folder to a GitHub repository and enable GitHub Pages on its default branch/root.
+## Deploy via GitHub Pages
+1. Open your `yoze` repository and use Settings → Pages.
+2. Select `Deploy from a branch`, `main`, `/ (root)`, Save.
+3. Keep `index.html` at repository root, with the entire `assets` folder intact.
+4. After deployment, visit `https://youssefbakr788-prog.github.io/yoze/`.
+5. If images fail, check `https://youssefbakr788-prog.github.io/yoze/assets/images/hero.svg`.
 
-## Important notes
-- Illustrations are artistic concepts, **not real clothing product photography**. Replace with legally licensed or personally photographed product images before commercial launch.
-- Products are fictitious concepts; no checkout, real pricing, or signup backend is active.
-- The heart icon and bag persist via browser localStorage only.
-- CSS imports a Google Font when online and falls back to Arial locally.
+## Files
+- `index.html`: semantic responsive HTML.
+- `assets/css/styles.css`: dark/blue/silver editorial design.
+- `assets/js/app.js`: bilingual UI, search, favourites, preview bag, product quick views, size reference, local demo state.
+- `assets/images/*.svg`: **all bundled original concept fashion illustrations**. No remote photo links.
+- `assets/favicon.svg`: site icon.
+- `.nojekyll`: tells GitHub Pages not to run Jekyll.
 
-## Publish
-In GitHub, create/open a repository, upload `index.html` and `assets/` at the root. From Settings > Pages, select Deploy from a branch, main, root. Keep `assets/` exactly as provided.
+## Commerce status
+This is a **demonstration/pre-launch concept**, not a live online store. No backend, payment gateway, real orders, shipping quotes, emails, or product inventory. Prices and actual garment specifications are deliberately not claimed.
+
+## Editing
+Replace SVG concept illustrations with authorized real product photos in `assets/images` and update the filenames in `index.html` / `assets/js/app.js`. Add confirmed prices, social links, contact details and checkout backend only when available.
+
+## Site navigation
+English and Arabic toggle; mobile layout; product search and category filters; preview cart; wishlist; lookbook; FAQ; illustrative size chart.
